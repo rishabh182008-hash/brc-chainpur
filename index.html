@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRC Chainpur - Official Grievance Portal</title>
+    <!-- Tailwind CSS for sleek premium design system -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Pro style UI glyph icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .input-focus:focus { border-color: #047857; box-shadow: 0 0 0 3px rgba(4, 120, 87, 0.15); }
+    </style>
+</head>
+<body class="bg-[#f8fafc] font-sans text-slate-800 min-h-screen flex flex-col antialiased">
+
+    <!-- TOP PREMIUM NAVBAR HEADER -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center space-x-3.5 cursor-pointer" onclick="showSection('landing-view')">
+                <div class="bg-emerald-50 text-emerald-700 w-12 h-12 rounded-xl flex items-center justify-center text-2xl font-bold shadow-sm border border-emerald-100">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <div>
+                    <h1 class="text-lg font-black text-slate-900 tracking-tight leading-none flex items-center gap-2">BRC CHAINPUR <span class="text-xs bg-emerald-100 text-emerald-800 font-extrabold px-2 py-0.5 rounded border border-emerald-200 uppercase">MIS v2.1</span></h1>
+                    <p class="text-xs text-slate-500 font-medium mt-1">Department of School Education & Literacy, Jharkhand</p>
+                </div>
+            </div>
+            <nav id="nav-actions" class="flex items-center gap-2"></nav>
+        </div>
+    </header>
+
+    <!-- MAIN ACTIVE CONTAINER FRAME -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+        <!-- ================= 1. CLEAN MODERN HOMEPAGE ================= -->
+        <div id="landing-view" class="space-y-12 block">
+            <!-- Hero Minimal Showcase card -->
+            <div class="bg-white border border-slate-200 rounded-3xl p-8 md:p-12 shadow-sm flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden">
+                <div class="space-y-5 max-w-xl z-10">
+                    <div class="inline-flex items-center gap-1.5 bg-slate-100 text-slate-800 px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase border border-slate-200">
+                        <i class="fa-solid fa-circle text-[8px] text-emerald-600 animate-pulse"></i> Integrated Node Hub
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-black text-slate-900 tracking-tight leading-tight">Unified School Grievance Desk Platform</h2>
+                    <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                        A clean, real-time communication framework empowering regional cluster heads and schools to immediately report infrastructure faults, database dropouts, or registry errors straight to the central MIS desk.
+                    </p>
+                    <div class="pt-2">
+                        <button onclick="showSection('auth-view')" class="bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-6 py-3 rounded-xl text-sm transition-all shadow-md hover:shadow flex items-center gap-2 group">
+                            Access Portal Console <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/3 flex justify-center opacity-10 md:opacity-100">
+                    <i class="fa-solid fa-folder-tree text-[140px] text-slate-200"></i>
+                </div>
+            </div>
+
+            <!-- ADMINISTRATIVE DIRECTORY CARD GRID -->
+            <div class="space-y-6">
+                <div class="flex flex-col justify-center items-center text-center max-w-md mx-auto">
+                    <h3 class="text-lg font-black text-slate-900 tracking-tight uppercase">Authorized BRC Desk Roster</h3>
+                    <div class="h-1 w-12 bg-emerald-700 rounded mt-1.5"></div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white border border-slate-200 rounded-2xl p-5 text-center space-y-4 shadow-sm animate-fade-in">
+                        <div class="w-14 h-14 bg-slate-50 border border-slate-200 text-slate-500 rounded-full flex items-center justify-center text-xl mx-auto"><i class="fa-solid fa-user-tie"></i></div>
+                        <div>
+                            <h4 class="text-xs text-slate-400 font-bold uppercase tracking-wider">BEEO</h4>
+                            <p class="font-extrabold text-slate-900 text-sm mt-0.5">Block Education Officer</p>
+                        </div>
+                        <div class="pt-2 border-t border-slate-100"><span class="font-mono text-xs font-bold text-slate-700 bg-slate-50 px-2.5 py-1 rounded-md border border-slate-200"><i class="fa-solid fa-phone text-slate-400 mr-1"></i>+91 94311XXXXX</span></div>
+                    </div>
+
+                    <!-- BPO Card Item (Niraj Kumar Focus) -->
+                    <div class="bg-white border-2 border-emerald-600/20 rounded-2xl p-5 text-center space-y-4 shadow-sm relative">
+                        <span class="absolute top-3 right-3 text-xs bg-emerald-50 text-emerald-700 font-extrabold px-2 py-0.5 rounded-full border border-emerald-100 uppercase scale-90">Nodal Head</span>
+                        <div class="w-14 h-14 bg-emerald-50 border border-emerald-200 text-emerald-700 rounded-full flex items-center justify-center text-xl mx-auto"><i class="fa-solid fa-id-badge"></i></div>
+                        <div>
+                            <h4 class="text-xs text-emerald-700 font-bold uppercase tracking-wider">BPO</h4>
+                            <p class="font-extrabold text-slate-900 text-sm mt-0.5">Niraj Kumar</p>
+                        </div>
+                        <div class="pt-2 border-t border-slate-100"><span class="font-mono text-xs font-black text-emerald-900 bg-emerald-50/70 px-2.5 py-1 rounded-md border border-emerald-200"><i class="fa-solid fa-phone text-emerald-600 mr-1"></i>+91 7870074145</span></div>
+                    </div>
+
+                    <div class="bg-white border border-slate-200 rounded-2xl p-5 text-center space-y-4 shadow-sm">
+                        <div class="w-14 h-14 bg-slate-50 border border-slate-200 text-slate-500 rounded-full flex items-center justify-center text-xl mx-auto"><i class="fa-solid fa-server"></i></div>
+                        <div>
+                            <h4 class="text-xs text-slate-400 font-bold uppercase tracking-wider">MIS Desk</h4>
+                            <p class="font-extrabold text-slate-900 text-sm mt-0.5">MIS Coordinator</p>
+                        </div>
+                        <div class="pt-2 border-t border-slate-100"><span class="font-mono text-xs font-bold text-slate-700 bg-slate-50 px-2.5 py-1 rounded-md border border-slate-200"><i class="fa-solid fa-phone text-slate-400 mr-1"></i>+91 99345XXXXX</span></div>
+                    </div>
+
+                    <div class="bg-white border border-slate-200 rounded-2xl p-5 text-center space-y-4 shadow-sm">
+                        <div class="w-14 h-14 bg-slate-50 border border-slate-200 text-slate-500 rounded-full flex items-center justify-center text-xl mx-auto"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div>
+                            <h4 class="text-xs text-slate-400 font-bold uppercase tracking-wider">Operator</h4>
+                            <p class="font-extrabold text-slate-900 text-sm mt-0.5">Computer Operator</p>
+                        </div>
+                        <div class="pt-2 border-t border-slate-100"><span class="font-mono text-xs font-bold text-slate-700 bg-slate-50 px-2.5 py-1 rounded-md border border-slate-200"><i class="fa-solid fa-phone text-slate-400 mr-1"></i>+91 70042XXXXX</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ================= 2. GATEWAY LOGIN ================= -->
+        <div id="auth-view" class="max-w-md mx-auto my-12 bg-white rounded-2xl border border-slate-200 shadow-xl overflow-hidden hidden">
+            <div class="bg-slate-900 px-6 py-5 text-white flex justify-between items-center">
+                <h2 class="text-sm font-bold tracking-wide uppercase text-slate-200">Gateway Validation</h2>
+                <button onclick="showSection('landing-view')" class="text-slate-400 hover:text-white text-xs font-medium"><i class="fa-solid fa-xmark mr-1"></i> Cancel</button>
+            </div>
+            
+            <div class="p-6 space-y-6">
+                <div class="flex bg-slate-100 p-1 rounded-xl">
+                    <button id="tab-school" onclick="switchAuthTab('school')" class="w-1/2 py-2 text-xs font-bold rounded-lg bg-white text-slate-900 shadow-sm transition-all">School User</button>
+                    <button id="tab-mis" onclick="switchAuthTab('mis')" class="w-1/2 py-2 text-xs font-bold rounded-lg text-slate-500 hover:text-slate-900 transition-all">MIS Operator</button>
+                </div>
+
+                <form onsubmit="handleLogin(event)" class="space-y-4">
+                    <div>
+                        <label id="id-label" class="block text-xs font-bold text-slate-500 uppercase mb-1">UDISE Registration Number</label>
+                        <input type="text" id="login-id" required class="w-full px-3 py-2 border border-slate-200 bg-slate-50 rounded-lg text-sm outline-none input-focus text-slate-900 font-medium" placeholder="e.g., 202401">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-500 uppercase mb-1">Password Key</label>
+                        <input type="password" id="login-password" required class="w-full px-3 py-2 border border-slate-200 bg-slate-50 rounded-lg text-sm outline-none input-focus text-slate-900" placeholder="••••••••">
+                    </div>
+                    <div id="auth-error" class="hidden text-red-600 text-xs font-bold bg-red-50 p-2.5 rounded-lg border border-red-100"><i class="fa-solid fa-triangle-exclamation mr-1"></i> Authentication credentials mismatch.</div>
+                    <button type="submit" class="w-full bg-slate-950 hover:bg-slate-900 text-white font-bold py-2.5 rounded-xl text-sm shadow transition-colors">Sign In Container Node</button>
+                </form>
+                
+                <div class="p-3 bg-amber-50 rounded-xl border border-amber-200 text-xs text-amber-900 space-y-1">
+                    <p class="font-bold"><i class="fa-solid fa-circle-info mr-0.5"></i> Verification Parameters:</p>
+                    <p>School: <code>202401</code> / <code>school123</code> | MIS: <code>admin</code> / <code>admin123</code></p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ================= 3. COMPREHENSIVE SCHOOL CONSOLE ================= -->
+        <div id="school-dashboard" class="hidden space-y-6">
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                <div>
+                    <h2 class="text-xl font-black text-slate-900" id="school-welcome-title">School Core Terminal</h2>
+                    <p class="text-xs text-slate-500 mt-1">Authorized Entry Node Map Connection Verified</p>
+                </div>
+                <div class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-3 py-1 rounded-full text-xs font-bold"><i class="fa-solid fa-circle-check text-emerald-600 mr-1"></i> Data Node Secure</div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Advanced Verification Grievance Log Sheet -->
+                <div class="lg:col-span-1 bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <div class="bg-slate-50 border-b border-slate-200 px-4 py-3.5"><h3 class="font-bold text-slate-900 text-xs uppercase tracking-wider"><i class="fa-solid fa-file-invoice text-emerald-600 mr-1.5"></i>Submit Issue Dossier</h3></div>
+                    
+                    <form onsubmit="submitGrievance(event)" class="p-5 space-y-4">
+                        <div class="grid grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-500 uppercase mb-1">UDISE Code *</label>
+                                <input type="text" id="frm-udise" required readonly class="w-full px-2.5 py-1.5 bg-slate-100 border border-slate-200 rounded-md text-xs font-mono font-bold text-slate-600 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-500 uppercase mb-1">School Category *</label>
+                                <select id="frm-category" required class="w-full px-2.5 py-1.5 bg-slate-50 border border-slate-200 rounded-md text-xs font-semibold outline-none input-focus">
+                                    <option value="Primary (Class 1-5)">Primary (1-5)</option>
+                                    <option value="Middle (Class 1-8)">Middle (1-8)</option>
+                                    <option value="High School (Class 1-10)">High School (1-10)</option>
+                                    <option value="Higher Secondary (1-12)">Higher Secondary (1-12)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Cluster Name *</label>
+                                <input type="text" id="frm-cluster" required class="w-full px-2.5 py-1.5 bg-slate-50 border border-slate-200 rounded-md text-xs outline-none input-focus placeholder-slate-400" placeholder="e.g., Chainpur Core">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Headmaster Name *</label>
+                                <input type="text" id="frm-hm" required class="w-full px-2.5 py-1.5 bg-slate-50 border border-slate-200 rounded-md text-xs outline-none input-focus placeholder-slate-400" placeholder="HM Full Name">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Contact Mobile Number *</label>
+                            <input type="text" id="frm-phone" maxlength="10" required pattern="\d{10}" class="w-full px-2.5 py-1.5 bg-slate-50 border border-slate-200 rounded-md text-xs font-mono outline-none input-focus placeholder-slate-400" placeholder="10-digit smartphone index">
+                        </div>
+
+                        <div class="border-t border-slate-100 pt-3">
+                            <label class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Target Service System Platform</label>
+                            <select id="comp-category" required class="w-full px-2.5 py-1.5 bg-slate-50 border border-slate-200 rounded-md text-xs outline-none input-focus font-semibold">
+                                <option value="APAAR ID">APAAR Registration Framework</option>
+                                <option value="RAIL Exam">RAIL Assessment Pipeline</option>
+                                <option value="e-VidyaVahini">eVV Biometric Logs Terminal</option>
+                                <option value="Mid-Day Meal">MDM Registry Pipeline</option>
+                                <option value="Infrastructure">Infrastructure Grants</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Issue Subject Headline</label>
+                            <input type="text" id="comp-subject" required class="w-full px-2.5 py-1.5 bg-slate-50 border border-slate-200 rounded-md text-xs outline-none input-focus placeholder-slate-400" placeholder="Short summarizing summary line">
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Comprehensive Description</label>
+                            <textarea id="comp-description" rows="3" required class="w-full px-2.5 py-1.5 bg-slate-50 border border-slate-200 rounded-md text-xs outline-none input-focus placeholder-slate-400" placeholder="Provide system errors codes, mismatch timelines, or precise requirements..."></textarea>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Urgency State</label>
+                            <div class="grid grid-cols-3 gap-2">
+                                <label class="border border-slate-200 rounded-lg p-1.5 flex items-center justify-center text-xs font-bold cursor-pointer bg-slate-50 hover:bg-slate-100"><input type="radio" name="priority" value="Low" class="mr-1 accent-emerald-700"> Low</label>
+                                <label class="border border-slate-200 rounded-lg p-1.5 flex items-center justify-center text-xs font-bold cursor-pointer bg-slate-50 hover:bg-slate-100"><input type="radio" name="priority" value="Medium" checked class="mr-1 accent-emerald-700"> Med</label>
+                                <label class="border border-slate-200 rounded-lg p-1.5 flex items-center justify-center text-xs font-bold cursor-pointer bg-slate-50 hover:bg-slate-100"><input type="radio" name="priority" value="High" class="mr-1 accent-emerald-700"> High</label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-2 rounded-xl text-xs shadow-sm transition flex items-center justify-center gap-1.5"><i class="fa-solid fa-paper-plane text-[10px]"></i> Dispatch Core Ticket</button>
+                    </form>
+                </div>
+
+                <!-- Live Log Monitor -->
+                <div class="lg:col-span-2 space-y-4">
+                    <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                        <div class="bg-slate-50 border-b border-slate-200 px-4 py-3.5"><h3 class="font-bold text-slate-900 text-xs uppercase tracking-wider"><i class="fa-solid fa-list-check text-emerald-600 mr-1.5"></i>Terminal Realtime Progress Ledger</h3></div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left text-xs border-collapse">
+                                <thead>
+                                    <tr class="bg-slate-100 text-slate-500 font-bold uppercase border-b border-slate-200 text-[10px] tracking-wider">
+                                        <th class="p-3">Ticket</th>
+                                        <th class="p-3">Infrastructure</th>
+                                        <th class="p-3">Dossier Details</th>
+                                        <th class="p-3 text-center">Urgency</th>
+                                        <th class="p-3 text-center">Resolution</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="school-complaints-table" class="divide-y divide-slate-100 font-medium text-slate-700"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ================= 4. MIS CENTRAL ADMIN OFFICE SYSTEM PANEL ================= -->
+        <div id="mis-dashboard" class="hidden space-y-6">
+            <!-- Analytics Counter boxes -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white border border-slate-200 p-4 rounded-xl shadow-sm flex items-center justify-between">
+                    <div><p class="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Captured</p><h3 class="text-xl font-black mt-0.5" id="stat-total">0</h3></div>
+                    <div class="bg-slate-50 border border-slate-100 text-slate-600 w-8 h-8 rounded-lg flex items-center justify-center"><i class="fa-solid fa-server"></i></div>
+                </div>
+                <div class="bg-white border border-slate-200 p-4 rounded-xl shadow-sm flex items-center justify-between">
+                    <div><p class="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Pending</p><h3 class="text-xl font-black text-rose-600 mt-0.5" id="stat-pending">0</h3></div>
+                    <div class="bg-rose-50 border border-rose-100 text-rose-600 w-8 h-8 rounded-lg flex items-center justify-center"><i class="fa-solid fa-hourglass"></i></div>
+                </div>
+                <div class="bg-white border border-slate-200 p-4 rounded-xl shadow-sm flex items-center justify-between">
+                    <div><p class="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Processing</p><h3 class="text-xl font-black text-amber-600 mt-0.5" id="stat-progress">0</h3></div>
+                    <div class="bg-amber-50 border border-amber-100 text-amber-600 w-8 h-8 rounded-lg flex items-center justify-center"><i class="fa-solid fa-arrows-spin fa-spin"></i></div>
+                </div>
+                <div class="bg-white border border-slate-200 p-4 rounded-xl shadow-sm flex items-center justify-between">
+                    <div><p class="text-[10px] text-slate-400 font-bold uppercase tracking-wide">Resolved</p><h3 class="text-xl font-black text-emerald-600 mt-0.5" id="stat-resolved">0</h3></div>
+                    <div class="bg-emerald-50 border border-emerald-100 text-emerald-700 w-8 h-8 rounded-lg flex items-center justify-center"><i class="fa-solid fa-circle-check"></i></div>
+                </div>
+            </div>
+
+            <!-- Centralized Master Admin System Control Table View -->
+            <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                <div class="bg-slate-50 border-b border-slate-200 px-4 py-3.5 flex justify-between items-center"><h3 class="font-bold text-slate-900 text-xs uppercase tracking-wider"><i class="fa-solid fa-gears text-emerald-600 mr-1.5"></i>Centralized Block Administration Control Registry</h3></div>
+                
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-xs border-collapse">
+                        <thead>
+                            <tr class="bg-slate-100 text-slate-500 font-bold uppercase border-b border-slate-200 text-[10px] tracking-wider">
+                                <th class="p-3">Ticket ID</th>
+                                <th class="p-3">School Node Vector</th>
+                                <th class="p-3">System Node</th>
+                                <th class="p-3">Grievance & Profile Parameters</th>
+                                <th class="p-3 text-center">Urgency</th>
+                                <th class="p-3 text-center">State</th>
+                                <th class="p-3 text-center">Actions / Reports</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-complaints-table" class="divide-y divide-slate-100 font-medium text-slate-700"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- SYSTEM GLOBAL FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 text-[11px] text-center py-6 border-t border-slate-800 mt-12">
+        <p>&copy; 2026 Block Resource Centre (BRC) Chainpur. All Rights Reserved.</p>
+        <p class="text-slate-600 mt-1 uppercase tracking-widest text-[9px]">Verified Secure Node Platform Framework Node Operator &bull; Office of BPO Niraj Kumar</p>
+    </footer>
+
+    <!-- CORE LOGIC APPLICATION CODE ENGINE LAYER -->
+    <script>
+        let currentAuthMode = 'school';
+        let currentUser = null;
+
+        const targetSchools = {
+            "202401": { name: "MS Chainpur", cluster: "Chainpur Core", type: "Middle (Class 1-8)", hm: "S. K. Prasad", phone: "9876543210" },
+            "202402": { name: "UPS Shahpur", cluster: "Shahpur Circle", type: "Primary (Class 1-5)", hm: "R. Sharma", phone: "8765432109" }
+        };
+
+        let globalComplaintsRegistry = [
+            {
+                ticketNo: "BRCC-2026-001",
+                schoolCode: "202401",
+                schoolName: "MS Chainpur",
+                schoolType: "Middle (Class 1-8)",
+                clusterName: "Chainpur Core",
+                hmName: "S. K. Prasad",
+                hmPhone: "9876543210",
+                category: "e-VidyaVahini",
+                subject: "Biometric synchronization timeout issue",
+                description: "The backend framework throws internal server error timeout logs during the student digital enrollment process sync.",
+                priority: "High",
+                status: "Pending",
+                remarks: ""
+            }
+        ];
+
+        function showSection(sectionId) {
+            document.getElementById('landing-view').classList.add('hidden');
+            document.getElementById('auth-view').classList.add('hidden');
+            document.getElementById('school-dashboard').classList.add('hidden');
+            document.getElementById('mis-dashboard').classList.add('hidden');
+            document.getElementById(sectionId).classList.remove('hidden');
+            renderNavigation(sectionId);
+        }
+
+        function switchAuthTab(type) {
+            currentAuthMode = type;
+            const sBtn = document.getElementById('tab-school');
+            const mBtn = document.getElementById('tab-mis');
+            const lbl = document.getElementById('id-label');
+            document.getElementById('auth-error').classList.add('hidden');
+            
+            if (type === 'school') {
+                sBtn.className = "w-1/2 py-2 text-xs font-bold rounded-lg bg-white text-slate-900 shadow-sm transition-all";
+                mBtn.className = "w-1/2 py-2 text-xs font-bold rounded-lg text-slate-500 hover:text-slate-900 transition-all";
+                lbl.innerText = "UDISE Registration Number";
+            } else {
+                mBtn.className = "w-1/2 py-2 text-xs font-bold rounded-lg bg-white text-slate-900 shadow-sm transition-all";
+                sBtn.className = "w-1/2 py-2 text-xs font-bold rounded-lg text-slate-500 hover:text-slate-900 transition-all";
+                lbl.innerText = "MIS Admin ID Reference";
+            }
+        }
+
+        function handleLogin(event) {
+            event.preventDefault();
+            const idVal = document.getElementById('login-id').value.trim();
+            const passVal = document.getElementById('login-password').value;
+            const err = document.getElementById('auth-error');
+            err.classList.add("hidden");
+
+            if (currentAuthMode === 'school') {
+                if (targetSchools[idVal] && passVal === 'school123') {
+                    currentUser = { type: 'school', code: idVal, name: targetSchools[idVal].name };
+                    showSection('school-dashboard');
+                    document.getElementById('school-welcome-title').innerText = `${currentUser.name} Node Terminal`;
+                    document.getElementById('frm-udise').value = currentUser.code;
+                    document.getElementById('frm-cluster').value = targetSchools[idVal].cluster;
+                    document.getElementById('frm-hm').value = targetSchools[idVal].hm;
+                    document.getElementById('frm-phone').value = targetSchools[idVal].phone;
+                    renderSchoolTable();
+                } else { err.classList.remove('hidden'); }
+            } else {
+                if (idVal === 'admin' && passVal === 'admin123') {
+                    currentUser = { type: 'mis', id: 'admin', name: 'Central MIS Desk' };
+                    showSection('mis-dashboard');
+                    renderAdminView();
+                } else { err.classList.remove('hidden'); }
+            }
+        }
+
+        function triggerLogout() {
+            currentUser = null;
+            document.getElementById('login-form')?.reset();
+            showSection('landing-view');
+        }
+
+        function renderNavigation(section) {
+            const container = document.getElementById('nav-actions');
+            if (currentUser) {
+                container.innerHTML = `
+                    <div class="flex items-center gap-2">
+                        <span class="text-xs bg-slate-100 font-bold border border-slate-200 px-3 py-1.5 rounded-lg text-slate-800"><i class="fa-solid fa-circle-user mr-1 text-emerald-700"></i> ${currentUser.name}</span>
+                        <button onclick="triggerLogout()" class="bg-rose-600 hover:bg-rose-700 text-white font-bold px-3 py-1.5 rounded-lg text-xs transition"><i class="fa-solid fa-power-off"></i></button>
+                    </div>`;
+                return;
+            }
+            container.innerHTML = section === 'auth-view' ? 
+                `<button onclick="showSection('landing-view')" class="text-xs border border-slate-200 font-bold bg-white px-4 py-2 rounded-xl text-slate-700 hover:bg-slate-50 transition"><i class="fa-solid fa-house mr-1"></i> Home</button>` :
+                `<button onclick="showSection('auth-view')" class="text-xs font-bold bg-slate-950 hover:bg-slate-900 px-4 py-2 rounded-xl text-white transition shadow-sm">Portal Authentication Gateway</button>`;
+        }
+
+        function renderSchoolTable() {
+            const tbody = document.getElementById('school-complaints-table');
+            const data = globalComplaintsRegistry.filter(c => c.schoolCode === currentUser.code);
+            if(data.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="5" class="p-6 text-center text-slate-400 font-medium">No system log files found matching registration profile.</td></tr>`;
+                return;
+            }
+            tbody.innerHTML = data.map(t => `
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                    <td class="p-3 font-mono font-bold text-slate-900">${t.ticketNo}</td>
+                    <td class="p-3"><span class="bg-slate-100 text-slate-800 text-[10px] font-extrabold px-2 py-0.5 rounded border border-slate-200">${t.category}</span></td>
+                    <td class="p-3 max-w-xs">
+                        <p class="font-extrabold text-slate-900 text-xs">${t.subject}</p>
+                        <p class="text-slate-400 text-[11px] mt-0.5 truncate">${t.description}</p>
+                        ${t.remarks ? `<p class="bg-emerald-50/60 text-emerald-800 border border-emerald-100 p-2 rounded-lg text-[11px] mt-2 font-semibold"><i class="fa-solid fa-reply mr-1"></i><strong>Admin Action Notes:</strong> ${t.remarks}</p>`:''}
+                    </td>
+                    <td class="p-3 text-center">${getUrgencyBadge(t.priority)}</td>
+                    <td class="p-3 text-center">${getStatusBadge(t.status)}</td>
+                </tr>`).join('');
+        }
+
+        function submitGrievance(event) {
+            event.preventDefault();
+            const newTicket = {
+                ticketNo: `BRCC-2026-${String(globalComplaintsRegistry.length + 1).padStart(3, '0')}`,
+                schoolCode: currentUser.code,
+                schoolName: currentUser.name,
+                schoolType: document.getElementById('frm-category').value,
+                clusterName: document.getElementById('frm-cluster').value.trim(),
+                hmName: document.getElementById('frm-hm').value.trim(),
+                hmPhone: document.getElementById('frm-phone').value.trim(),
+                category: document.getElementById('comp-category').value,
+                subject: document.getElementById('comp-subject').value.trim(),
+                description: document.getElementById('comp-description').value.trim(),
+                priority: document.querySelector('input[name="priority"]:checked').value,
+                status: 'Pending',
+                remarks: ''
+            };
+            globalComplaintsRegistry.unshift(newTicket);
+            document.getElementById('comp-subject').value = "";
+            document.getElementById('comp-description').value = "";
+            alert(`Grievance Dispatched Successfully!\nSecure Tracking Key ID: ${newTicket.ticketNo}`);
+            renderSchoolTable();
+        }
+
+        function renderAdminView() {
+            updateCounters();
+            const tbody = document.getElementById('admin-complaints-table');
+            if(globalComplaintsRegistry.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="7" class="p-6 text-center text-slate-400">Empty log arrays.</td></tr>`;
+                return;
+            }
+            tbody.innerHTML = globalComplaintsRegistry.map((t, idx) => `
+                <tr class="hover:bg-slate-50/80 transition-colors text-xs">
+                    <td class="p-3 font-mono font-bold text-slate-900">${t.ticketNo}</td>
+                    <td class="p-3">
+                        <p class="font-extrabold text-slate-900">${t.schoolName}</p>
+                        <p class="text-[10px] text-slate-400 font-mono">UDISE: ${t.schoolCode}</p>
+                    </td>
+                    <td class="p-3"><span class="bg-slate-100 text-slate-800 text-[10px] font-extrabold px-2 py-0.5 rounded border border-slate-200">${t.category}</span></td>
+                    <td class="p-3 max-w-md space-y-2">
+                        <div class="bg-slate-50 border border-slate-100 p-2 rounded-lg text-[11px] grid grid-cols-2 gap-x-2 text-slate-500 font-medium">
+                            <p><strong>HM:</strong> ${t.hmName}</p>
+                            <p><strong>Mob:</strong> ${t.hmPhone}</p>
+                            <p><strong>Cluster:</strong> ${t.clusterName}</p>
+                            <p><strong>Type:</strong> ${t.schoolType}</p>
+                        </div>
+                        <p class="font-extrabold text-slate-900 text-xs">${t.subject}</p>
+                        <p class="text-slate-400 text-[11px]">${t.description}</p>
+                        <div class="flex items-center gap-1.5 pt-1">
+                            <input type="text" id="rem-${idx}" value="${t.remarks}" placeholder="Log official resolution notes..." class="w-full text-[11px] px-2 py-1 bg-slate-50 border border-slate-200 rounded outline-none input-focus">
+                            <button onclick="saveRemarks(${idx})" class="bg-slate-900 hover:bg-black text-white px-2 py-1 rounded text-[10px] font-bold tracking-wide uppercase transition shadow-sm">Save</button>
+                        </div>
+                    </td>
+                    <td class="p-3 text-center">${getUrgencyBadge(t.priority)}</td>
+                    <td class="p-3 text-center">${getStatusBadge(t.status)}</td>
+                    <td class="p-3">
+                        <div class="flex flex-col gap-1 items-center justify-center">
+                            <button onclick="updateStatus(${idx}, 'In Progress')" class="w-24 text-[10px] bg-amber-500 hover:bg-amber-600 text-white py-1 rounded font-extrabold tracking-wider transition uppercase">Process</button>
+                            <button onclick="updateStatus(${idx}, 'Resolved')" class="w-24 text-[10px] bg-emerald-600 hover:bg-emerald-700 text-white py-1 rounded font-extrabold tracking-wider transition uppercase">Resolve</button>
+                            <button onclick="printTicketReceipt(${idx})" class="w-24 text-[10px] border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 py-1 rounded font-extrabold tracking-wider transition uppercase shadow-sm mt-1 flex items-center justify-center gap-1"><i class="fa-solid fa-print text-[9px]"></i> Print</button>
+                        </div>
+                    </td>
+                </tr>`).join('');
+        }
+
+        function printTicketReceipt(index) {
+            const ticket = globalComplaintsRegistry[index];
+            
+            // Generate clean isolated document inside an ephemeral frame pop-out tab
+            const printWindow = window.open('', '_blank', 'width=850,height=900');
+            
+            const receiptHtml = `
+                <html>
+                <head>
+                    <title>Print Receipt - ${ticket.ticketNo}</title>
+                    <style>
+                        body { font-family: 'Times New Roman', serif; padding: 30px; color: #000; background: #fff; line-height: 1.5; }
+                        .receipt-box { border: 3px double #000; padding: 25px; max-w: 800px; margin: 0 auto; }
+                        .header-block { text-align: center; border-bottom: 2px solid #000; padding-bottom: 12px; margin-bottom: 20px; }
+                        .title-main { font-size: 22px; font-weight: bold; margin: 0; text-transform: uppercase; }
+                        .title-sub { font-size: 13px; margin: 4px 0 0 0; font-style: italic; color: #333; }
+                        .badge-banner { font-size: 16px; font-weight: bold; margin: 15px 0 0 0; background: #f1f5f9; padding: 6px; border: 1px dashed #000; text-align: center; }
+                        .data-table { width: 100%; border-collapse: collapse; margin-top: 15px; margin-bottom: 20px; font-size: 14px; }
+                        .data-table td { padding: 6px; vertical-align: top; }
+                        .field-label { font-weight: bold; width: 30%; }
+                        .field-value { border-bottom: 1px dotted #000; }
+                        .content-card { margin-top: 15px; padding: 12px; border: 1px solid #000; background-color: #fafafa; }
+                        .content-title { margin: 0 0 6px 0; font-size: 13px; text-transform: uppercase; border-bottom: 1px solid #ccc; padding-bottom: 2px; }
+                        .signature-row { margin-top: 60px; display: flex; justify-content: space-between; font-size: 13px; }
+                        .sig-box { text-align: center; width: 42%; }
+                        .sig-line { border-top: 1px solid #000; padding-top: 4px; margin-top: 40px; }
+                        @media print { body { padding: 0; } .receipt-box { border: 2px solid #000; } }
+                    </style>
+                </head>
+                <body>
+                    <div class="receipt-box">
+                        <div class="header-block">
+                            <div class="title-main">Office of the Block Resource Centre (BRC) Chainpur</div>
+                            <div class="title-sub">Department of School Education & Literacy, Govt. of Jharkhand</div>
+                            <div class="badge-banner">OFFICIAL SYSTEM GRIEVANCE RECEIPT VOUCHER</div>
+                        </div>
+                        
+                        <table class="data-table">
+                            <tr>
+                                <td class="field-label">Ticket Tracking ID:</td>
+                                <td class="field-value" style="font-family: monospace; font-weight: bold; font-size: 15px;">${ticket.ticketNo}</td>
+                            </tr>
+                            <tr>
+                                <td class="field-label">School UDISE Code:</td>
+                                <td class="field-value" style="font-family: monospace;">${ticket.schoolCode}</td>
+                            </tr>
+                            <tr>
+                                <td class="field-label">School Institution:</td>
+                                <td class="field-value" style="font-weight: bold;">${ticket.schoolName}</td>
+                            </tr>
+                            <tr>
+                                <td class="field-label">School Classification:</td>
+                                <td class="field-value">${ticket.schoolType}</td>
+                            </tr>
+                            <tr>
+                                <td class="field-label">Assigned Cluster Node:</td>
+                                <td class="field-value">${ticket.clusterName}</td>
+                            </tr>
+                            <tr>
+                                <td class="field-label">Headmaster In-Charge:</td>
+                                <td class="field-value">${ticket.hmName}</td>
+                            </tr>
+                            <tr>
+                                <td class="field-label">Contact Phone index:</td>
+                                <td class="field-value" style="font-family: monospace;">${ticket.hmPhone}</td>
+                            </tr>
+                            <tr>
+                                <td class="field-label">Infrastructure System:</td>
+                                <td class="field-value" style="font-weight: bold;">${ticket.category}</td>
+                            </tr>
+                            <tr>
+                                <td class="field-label">Urgency Priority Level:</td>
+                                <td class="field-value" style="text-transform: uppercase; font-weight: bold;">${ticket.priority}</td>
+                            </tr>
+                            <tr>
+                                <td class="field-label">Current Progress State:</td>
+                                <td class="field-value" style="text-transform: uppercase; font-weight: bold;">${ticket.status}</td>
+                            </tr>
+                        </table>
+
+                        <div class="content-card">
+                            <div class="content-title">Grievance Headline Subject Context</div>
+                            <p style="font-size: 13px; font-weight: bold; margin: 4px 0 8px 0;">"${ticket.subject}"</p>
+                            <div class="content-title" style="border: none; font-size: 11px; color: #444;">Detailed System Description</div>
+                            <p style="font-size: 12px; margin: 0; text-align: justify;">${ticket.description}</p>
+                        </div>
+
+                        <div class="content-card" style="border-style: dashed; min-height: 50px;">
+                            <div class="content-title">Official MIS Action & Resolution Remarks</div>
+                            <p style="font-size: 12px; margin: 4px 0 0 0; font-style: italic;">${ticket.remarks || 'No resolution history logs appended yet. Ticket remains inside active evaluation grid.'}</p>
+                        </div>
+
+                        <div class="signature-row">
+                            <div class="sig-box">
+                                <div class="sig-line">Signature of School Headmaster</div>
+                                <div style="font-size: 10px; color: #555; margin-top: 2px;">(With Official Institute Seal)</div>
+                            </div>
+                            <div class="sig-box">
+                                <div style="font-weight: bold; margin-bottom: 2px;">Niraj Kumar</div>
+                                <div style="font-size: 11px; color: #333;">Block Program Officer (BPO)</div>
+                                <div class="sig-line" style="margin-top: 23px;">BRC Chainpur Authority Verification</div>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 35px; text-align: center; font-size: 10px; border-top: 1px solid #eee; padding-top: 8px; color: #666;">
+                            Document generated securely via BRC Chainpur Portal &bull; Timestamp: ${new Date().toLocaleString()}
+                        </div>
+                    </div>
+                </body>
+                </html>
+            `;
+            
+            printWindow.document.write(receiptHtml);
+            printWindow.document.close();
+            
+            // Enforce window focal point before invoking system preview hardware hooks
+            printWindow.focus();
+            setTimeout(() => {
+                printWindow.print();
+            }, 350);
+        }
+
+        function updateCounters() {
+            document.getElementById('stat-total').innerText = globalComplaintsRegistry.length;
+            document.getElementById('stat-pending').innerText = globalComplaintsRegistry.filter(c => c.status === 'Pending').length;
+            document.getElementById('stat-progress').innerText = globalComplaintsRegistry.filter(c => c.status === 'In Progress').length;
+            document.getElementById('stat-resolved').innerText = globalComplaintsRegistry.filter(c => c.status === 'Resolved').length;
+        }
+
+        function updateStatus(idx, s) { globalComplaintsRegistry[idx].status = s; renderAdminView(); }
+        function saveRemarks(idx) {
+            globalComplaintsRegistry[idx].remarks = document.getElementById(`rem-${idx}`).value.trim();
+            alert("Official data remark node synchronized successfully.");
+            renderAdminView();
+        }
+
+        function getUrgencyBadge(p) {
+            if(p==='High') return `<span class="bg-rose-50 text-rose-700 text-[10px] font-extrabold px-2 py-0.5 rounded border border-rose-100 uppercase tracking-wide">High</span>`;
+            if(p==='Medium') return `<span class="bg-amber-50 text-amber-700 text-[10px] font-extrabold px-2 py-0.5 rounded border border-amber-100 uppercase tracking-wide">Medium</span>`;
+            return `<span class="bg-slate-100 text-slate-600 text-[10px] font-extrabold px-2 py-0.5 rounded border border-slate-200 uppercase tracking-wide">Low</span>`;
+        }
+
+        function getStatusBadge(s) {
+            if(s==='Resolved') return `<span class="bg-emerald-50 text-emerald-800 text-[10px] font-bold px-2 py-0.5 rounded border border-emerald-100">Resolved</span>`;
+            if(s==='In Progress') return `<span class="bg-amber-50 text-amber-800 text-[10px] font-bold px-2 py-0.5 rounded border border-amber-100">In Progress</span>`;
+            return `<span class="bg-rose-50 text-rose-800 text-[10px] font-bold px-2 py-0.5 rounded border border-rose-100">Pending</span>`;
+        }
+
+        showSection('landing-view');
+    </script>
+</body>
+</html>
